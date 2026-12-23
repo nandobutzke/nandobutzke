@@ -88,7 +88,3 @@ I'm always open to discussing software engineering, cloud architecture, AI, and 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fernando_Butzke-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernandobutzke)
 [![Gmail](https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fernandobutzke1@gmail.com)
-
----
-
-*Building things, learning constantly, and getting better at engineering every day.* 🚀
