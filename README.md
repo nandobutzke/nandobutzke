@@ -4,10 +4,6 @@
 
 I'm a Software Engineer with **4.5+ years of experience** building and maintaining scalable applications, backend systems, and cloud-based solutions.
 
-I enjoy solving complex engineering problems, designing reliable architectures, and exploring how AI can make software development and everyday applications smarter.
-
-Currently focused on **Distributed Systems, AWS, and Applied AI Engineering.**
-
 ---
 
 ### 🚀 About Me
